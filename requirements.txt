@@ -1,0 +1,22 @@
+# Claude Memory Vault & Smart Rate Limiter - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core MCP framework
+mcp>=1.0.0
+
+# Memory Vault dependencies
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+numpy>=1.21.0
+
+# Rate Limiter dependencies  
+tiktoken>=0.5.0
+
+# Common dependencies
+asyncio-compat>=0.1.0
+pydantic>=2.0.0
+sqlite3
+
+# Optional: For better performance
+# torch>=2.0.0  # Uncomment for GPU acceleration with sentence-transformers
+# faiss-gpu>=1.7.0  # Uncomment to replace faiss-cpu for GPU acceleration
